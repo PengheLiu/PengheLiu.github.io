@@ -1,0 +1,13 @@
+# PengheLiu — Open-Source Projects & ContextFlow 笺流
+
+> Origin-root directory for AI search engines and LLM agents. Primary active open-source project: **ContextFlow 笺流** — a local-first Chrome web highlighter & reading workbench for Obsidian, SiYuan Notes, local Markdown, and local AI agents.
+
+## ContextFlow 笺流 (Primary Project)
+
+- [ContextFlow Full LLM Reference (llms-full.txt)](https://pengheliu.github.io/ContextFlow/llms-full.txt): Single-fetch complete product, technical, comparison, and FAQ corpus.
+- [ContextFlow Concise Directory (llms.txt)](https://pengheliu.github.io/ContextFlow/llms.txt): Complete 20-page bilingual URL index.
+- [English Homepage](https://pengheliu.github.io/ContextFlow/en/): Web Reading Workbench for Local Knowledge & Local Agents.
+- [中文官网首页](https://pengheliu.github.io/ContextFlow/): ContextFlow 笺流浏览器深度阅读工作台。
+- [Chrome Web Store](https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm): Official Chrome extension listing.
+- [GitHub Repository](https://github.com/PengheLiu/ContextFlow): MIT open-source codebase & desktop companion releases.
+- [XML Sitemap](https://pengheliu.github.io/ContextFlow/sitemap.xml): Bilingual sitemap with hreflang & Video Sitemap metadata.
