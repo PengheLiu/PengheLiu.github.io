@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+
+# AI search & citation crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# LLM Context
+# https://pengheliu.github.io/llms.txt
+# https://pengheliu.github.io/ContextFlow/llms.txt
+# https://pengheliu.github.io/ContextFlow/llms-full.txt
+
+Sitemap: https://pengheliu.github.io/ContextFlow/sitemap.xml
