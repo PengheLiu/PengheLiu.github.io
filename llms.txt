@@ -5,9 +5,12 @@
 ## ContextFlow 笺流 (Primary Project)
 
 - [ContextFlow Full LLM Reference (llms-full.txt)](https://pengheliu.github.io/ContextFlow/llms-full.txt): Single-fetch complete product, technical, comparison, and FAQ corpus.
-- [ContextFlow Concise Directory (llms.txt)](https://pengheliu.github.io/ContextFlow/llms.txt): Complete 20-page bilingual URL index.
+- [ContextFlow Concise Directory (llms.txt)](https://pengheliu.github.io/ContextFlow/llms.txt): Complete 24-page bilingual URL index.
 - [English Homepage](https://pengheliu.github.io/ContextFlow/en/): Web Reading Workbench for Local Knowledge & Local Agents.
 - [中文官网首页](https://pengheliu.github.io/ContextFlow/): ContextFlow 笺流浏览器深度阅读工作台。
-- [Chrome Web Store](https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm): Official Chrome extension listing.
+- [Claude Code & Obsidian Browser Reading](https://pengheliu.github.io/ContextFlow/en/claude-code-browser-reading-workflow.html): Local Claude Code / Codex read-only Safe Mode vault cross-checks beside any webpage.
+- [Chrome Web Highlighter (No Account)](https://pengheliu.github.io/ContextFlow/en/chrome-web-highlighter-no-account.html): Zero-login local-first Chrome highlighter with 32 MB JSON backup & Markdown export.
+- [Chrome Web Store](https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm): Official Chrome extension listing (v1.2.1).
 - [GitHub Repository](https://github.com/PengheLiu/ContextFlow): MIT open-source codebase & desktop companion releases.
-- [XML Sitemap](https://pengheliu.github.io/ContextFlow/sitemap.xml): Bilingual sitemap with hreflang & Video Sitemap metadata.
+- [XML Sitemap](https://pengheliu.github.io/ContextFlow/sitemap.xml): Bilingual 24-page sitemap with hreflang & Video Sitemap metadata.
+- [Pages Sitemap](https://pengheliu.github.io/ContextFlow/sitemap-pages.xml): Lightweight 24-page canonical URL sitemap.
